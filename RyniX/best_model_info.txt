@@ -1,0 +1,13 @@
+SPRINT 2 - MODEL DEVELOPMENT RESULTS
+========================================
+
+Best Model: Linear Regression
+R² Score: 0.9998
+
+Linear Regression:
+  - R²: 0.9998
+  - RMSE: 0.04
+
+Random Forest:
+  - R²: 0.1380
+  - RMSE: 2.32
